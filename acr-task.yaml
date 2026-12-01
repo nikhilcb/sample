@@ -1,0 +1,8 @@
+version: v1.1.0
+
+steps:
+  - build: -t sdc711011prdacr01.azurecr.io/manualenquiry-prod:latest .
+  - cmd: |
+      docker login sdc711011prdacr01.azurecr.io -u sdc711011prdacr01 -p "1ZdLFH55hGkz1YwhQDOlM4wsGzIn7daQvr8d4VvRI6Qur9EzsBY4JQQJ99CJACi5YpzEqg7NAAACAZCRHJ5v"
+  - push:
+      - sdc711011prdacr01.azurecr.io/manualenquiry-prod:latest
